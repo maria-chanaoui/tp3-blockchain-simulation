@@ -37,7 +37,7 @@ Python 3 suffit, aucune installation n'est nécessaire :
 python3 simulation_blocs.py
 ```
 
-L'exécution prend quelques secondes à cause de la preuve de travail.
+L'exécution prend environ 3 secondes à cause de la preuve de travail.
 
 ## Sources
 
