@@ -1,8 +1,8 @@
 # Simulation d'une chaîne de blocs reliés par des empreintes cryptographiques
 
-**Auteur :** CHANAOUI Maria
-**Formation :** Master Parcours d'Excellence en Finance Appliquée, option FinTech, FSJES Marrakech, Université Cadi Ayyad
-**Module :** Blockchain, TP3 (A. Elbasri)
+- **Auteur :** CHANAOUI Maria
+- **Formation :** Master Parcours d'Excellence en Finance Appliquée, option FinTech, FSJES Marrakech, Université Cadi Ayyad
+- **Module :** Blockchain, TP3 (A. Elbasri)
 
 ## Question choisie
 
