@@ -49,4 +49,3 @@ L'exécution prend environ 3 secondes à cause de la preuve de travail.
 
 - Python 3 (bibliothèque standard : `hashlib`, `json`, `time`)
 - GitHub et GitHub Desktop
-- Assistant d'IA (Claude, Anthropic) : aide à la rédaction du code et du README. J'ai relu, exécuté et vérifié les résultats.
